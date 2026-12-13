@@ -1,33 +1,21 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import "@fontsource-variable/inter/wght.css";
 import "./globals.css";
-import Home from "../../components/Home";
-import { ThemeProvider } from "./provider";
-
-const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Portfolio",
-  description: "My Portfolio",
+  title: "Udit Narayan Pagad — Full-stack developer",
+  description:
+    "Explore Udit Narayan Pagad’s full-stack projects in inventory management, team collaboration and real-time messaging.",
 };
 
 export default function RootLayout({
   children,
-}: Readonly<{
+}: {
   children: React.ReactNode;
-}>) {
+}) {
   return (
     <html lang="en">
-      <body className={inter.className}>
-      <ThemeProvider
-            attribute="class"
-            defaultTheme="dark"
-            enableSystem
-            disableTransitionOnChange
-          >
-            {children}
-          </ThemeProvider>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
