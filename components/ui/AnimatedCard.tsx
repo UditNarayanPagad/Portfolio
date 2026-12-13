@@ -1,5 +1,5 @@
 "use client";
-import { animate, motion } from "framer-motion";
+import { animate, motion, type AnimationSequence } from "framer-motion";
 import React, { useEffect, useState } from "react";
 import { cn } from "../../utils/cn";
 import { GoCopilot } from "react-icons/go";
@@ -22,7 +22,7 @@ export function AnimatedCard() {
 const Skeleton = () => {
   const scale = [1, 1.1, 1];
   const transform = ["translateY(0px)", "translateY(-4px)", "translateY(0px)"];
-  const sequence = [
+  const sequence: AnimationSequence = [
     [
       ".circle-1",
       {
@@ -66,7 +66,6 @@ const Skeleton = () => {
   ];
 
   useEffect(() => {
-    // @ts-ignore
     animate(sequence, {
       repeat: Infinity,
       repeatDelay: 1,

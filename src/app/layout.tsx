@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import "@fontsource-variable/inter/wght.css";
 import "./globals.css";
-import Home from "../../components/Home";
 import { ThemeProvider } from "./provider";
 
-const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Portfolio",
@@ -18,7 +16,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={inter.className}>
+      <body style={{ fontFamily: "'Inter Variable', sans-serif" }}>
       <ThemeProvider
             attribute="class"
             defaultTheme="dark"
