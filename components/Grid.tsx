@@ -39,7 +39,7 @@ const Grid = () => {
             <SparklesCore className="w-full h-[100%] " />
             <div className="w-full absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
               <h1 className={"text-lg lg:text-3xl font-semibold text-center my-3"}>
-                I'm Proficient in both front-end and back-end development.
+                I&apos;m Proficient in both front-end and back-end development.
               </h1>
               <p
                 className={
